@@ -1,0 +1,78 @@
+======================================================================
+SECURITY INCIDENT INVESTIGATION REPORT
+Generated: 2026-06-19 11:36:08
+======================================================================
+
+1. EXECUTIVE SUMMARY
+----------------------------------------------------------------------
+Total alerts generated during this monitoring cycle: 8
+Critical: 4 | High: 4 | Medium: 0 | Low: 0
+
+2. THREAT CATEGORY BREAKDOWN
+----------------------------------------------------------------------
+  - SQL Injection Attempt: 4 incident(s)
+  - Impossible Travel: 3 incident(s)
+  - Brute Force Attack: 1 incident(s)
+
+3. SOURCE IPs INVOLVED
+----------------------------------------------------------------------
+  - 103.21.244.10 -> 192.168.1.15
+  - 185.220.101.5
+  - 192.168.1.15 -> 103.21.244.10
+  - 192.168.1.15 -> 45.227.255.206
+  - 45.227.255.206
+
+4. DETAILED FINDINGS
+----------------------------------------------------------------------
+
+  Finding #1: SQL Injection Attempt [CRITICAL]
+    Description : Malicious payload detected from 45.227.255.206 targeting /login?user=' OR '1'='1
+    Source      : 45.227.255.206
+    Timeframe   : 2026-06-19T10:16:08.042171 -> 2026-06-19T10:16:08.042171
+    Recommended Action: Block source IP, patch input validation, deploy WAF rule.
+
+  Finding #2: SQL Injection Attempt [CRITICAL]
+    Description : Malicious payload detected from 45.227.255.206 targeting /login?user=' UNION SELECT NULL--
+    Source      : 45.227.255.206
+    Timeframe   : 2026-06-19T10:17:08.042171 -> 2026-06-19T10:17:08.042171
+    Recommended Action: Block source IP, patch input validation, deploy WAF rule.
+
+  Finding #3: SQL Injection Attempt [CRITICAL]
+    Description : Malicious payload detected from 45.227.255.206 targeting /login?user=admin'--
+    Source      : 45.227.255.206
+    Timeframe   : 2026-06-19T10:18:08.042171 -> 2026-06-19T10:18:08.042171
+    Recommended Action: Block source IP, patch input validation, deploy WAF rule.
+
+  Finding #4: SQL Injection Attempt [CRITICAL]
+    Description : Malicious payload detected from 45.227.255.206 targeting /login?user=1; DROP TABLE users
+    Source      : 45.227.255.206
+    Timeframe   : 2026-06-19T10:19:08.042171 -> 2026-06-19T10:19:08.042171
+    Recommended Action: Block source IP, patch input validation, deploy WAF rule.
+
+  Finding #5: Brute Force Attack [HIGH]
+    Description : 35 failed login attempts from 185.220.101.5 within 5 minutes (target user: admin)
+    Source      : 185.220.101.5
+    Timeframe   : 2026-06-19T09:21:08.042171 -> 2026-06-19T09:25:40.042171
+    Recommended Action: Block source IP, enforce account lockout policy, enable MFA.
+
+  Finding #6: Impossible Travel [HIGH]
+    Description : User 'asharma' logged in from 192.168.1.15 then 103.21.244.10 within 6.0 minutes
+    Source      : 192.168.1.15 -> 103.21.244.10
+    Timeframe   : 2026-06-19T08:40:08.042171 -> 2026-06-19T08:46:08.042171
+    Recommended Action: Force password reset, verify with user, review session tokens.
+
+  Finding #7: Impossible Travel [HIGH]
+    Description : User 'asharma' logged in from 103.21.244.10 then 192.168.1.15 within 2.0 minutes
+    Source      : 103.21.244.10 -> 192.168.1.15
+    Timeframe   : 2026-06-19T08:46:08.042171 -> 2026-06-19T08:48:08.042171
+    Recommended Action: Force password reset, verify with user, review session tokens.
+
+  Finding #8: Impossible Travel [HIGH]
+    Description : User 'asharma' logged in from 192.168.1.15 then 45.227.255.206 within 1.0 minutes
+    Source      : 192.168.1.15 -> 45.227.255.206
+    Timeframe   : 2026-06-19T08:48:08.042171 -> 2026-06-19T08:49:08.042171
+    Recommended Action: Force password reset, verify with user, review session tokens.
+
+======================================================================
+END OF REPORT
+======================================================================

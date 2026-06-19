@@ -1,0 +1,4614 @@
+[
+  {
+    "timestamp": "2026-06-19T08:36:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "admin",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T08:37:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "admin",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T08:37:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "jdoe",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T08:37:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "rkumar",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T08:37:08.042171",
+    "log_type": "web",
+    "src_ip": "192.168.1.10",
+    "endpoint": "/checkout",
+    "method": "GET",
+    "status_code": 301,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T08:38:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "guest",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T08:38:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "asharma",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T08:38:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "svc_backup",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T08:38:08.042171",
+    "log_type": "web",
+    "src_ip": "192.168.1.10",
+    "endpoint": "/login",
+    "method": "POST",
+    "status_code": 301,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T08:39:08.042171",
+    "log_type": "web",
+    "src_ip": "198.51.100.4",
+    "endpoint": "/login",
+    "method": "GET",
+    "status_code": 404,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T08:39:08.042171",
+    "log_type": "web",
+    "src_ip": "192.168.1.22",
+    "endpoint": "/wp-admin",
+    "method": "GET",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T08:39:08.042171",
+    "log_type": "web",
+    "src_ip": "203.0.113.12",
+    "endpoint": "/login",
+    "method": "POST",
+    "status_code": 301,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T08:40:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "asharma",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T08:40:08.042171",
+    "log_type": "firewall",
+    "src_ip": "103.21.244.10",
+    "dst_ip": "10.0.0.5",
+    "dst_port": 22,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T08:40:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.22",
+    "dst_ip": "192.168.1.22",
+    "dst_port": 22,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T08:42:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "guest",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T08:42:08.042171",
+    "log_type": "firewall",
+    "src_ip": "185.220.101.5",
+    "dst_ip": "10.0.0.5",
+    "dst_port": 22,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T08:42:08.042171",
+    "log_type": "web",
+    "src_ip": "103.21.244.10",
+    "endpoint": "/login",
+    "method": "POST",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T08:43:08.042171",
+    "log_type": "web",
+    "src_ip": "10.0.0.5",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T08:45:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "svc_backup",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T08:45:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "svc_backup",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T08:45:08.042171",
+    "log_type": "firewall",
+    "src_ip": "185.220.101.5",
+    "dst_ip": "192.168.1.15",
+    "dst_port": 22,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T08:45:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.10",
+    "dst_ip": "10.0.0.5",
+    "dst_port": 443,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T08:45:08.042171",
+    "log_type": "firewall",
+    "src_ip": "203.0.113.12",
+    "dst_ip": "192.168.1.15",
+    "dst_port": 53,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T08:46:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "svc_backup",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T08:46:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "asharma",
+    "src_ip": "103.21.244.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T08:47:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "admin",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T08:47:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "rkumar",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T08:48:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "asharma",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T08:48:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "rkumar",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T08:48:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "rkumar",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T08:48:08.042171",
+    "log_type": "firewall",
+    "src_ip": "8.8.8.8",
+    "dst_ip": "192.168.1.22",
+    "dst_port": 80,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T08:48:08.042171",
+    "log_type": "firewall",
+    "src_ip": "103.21.244.10",
+    "dst_ip": "192.168.1.22",
+    "dst_port": 53,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T08:48:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.22",
+    "dst_ip": "10.0.0.5",
+    "dst_port": 53,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T08:49:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "jdoe",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T08:49:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "asharma",
+    "src_ip": "45.227.255.206",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T08:50:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "guest",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T08:50:08.042171",
+    "log_type": "firewall",
+    "src_ip": "8.8.8.8",
+    "dst_ip": "10.0.0.5",
+    "dst_port": 22,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T08:50:08.042171",
+    "log_type": "web",
+    "src_ip": "10.0.0.5",
+    "endpoint": "/dashboard",
+    "method": "POST",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T08:50:08.042171",
+    "log_type": "web",
+    "src_ip": "45.227.255.206",
+    "endpoint": "/login",
+    "method": "POST",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T08:50:08.042171",
+    "log_type": "web",
+    "src_ip": "192.168.1.10",
+    "endpoint": "/api/users",
+    "method": "POST",
+    "status_code": 404,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T08:51:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "admin",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T08:51:08.042171",
+    "log_type": "web",
+    "src_ip": "192.168.1.22",
+    "endpoint": "/admin",
+    "method": "GET",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T08:52:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "guest",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T08:52:08.042171",
+    "log_type": "firewall",
+    "src_ip": "10.0.0.5",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 22,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T08:52:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.15",
+    "dst_ip": "192.168.1.15",
+    "dst_port": 3389,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T08:52:08.042171",
+    "log_type": "web",
+    "src_ip": "198.51.100.4",
+    "endpoint": "/dashboard",
+    "method": "GET",
+    "status_code": 404,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T08:53:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "guest",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T08:53:08.042171",
+    "log_type": "web",
+    "src_ip": "192.168.1.15",
+    "endpoint": "/dashboard",
+    "method": "GET",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T08:54:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "admin",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T08:54:08.042171",
+    "log_type": "web",
+    "src_ip": "192.168.1.22",
+    "endpoint": "/checkout",
+    "method": "POST",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T08:55:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "jdoe",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T08:55:08.042171",
+    "log_type": "firewall",
+    "src_ip": "45.227.255.206",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 3389,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T08:56:08.042171",
+    "log_type": "firewall",
+    "src_ip": "10.0.0.5",
+    "dst_ip": "192.168.1.15",
+    "dst_port": 53,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T08:57:08.042171",
+    "log_type": "firewall",
+    "src_ip": "103.21.244.10",
+    "dst_ip": "192.168.1.15",
+    "dst_port": 3389,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T08:58:08.042171",
+    "log_type": "firewall",
+    "src_ip": "45.227.255.206",
+    "dst_ip": "10.0.0.5",
+    "dst_port": 53,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T08:58:08.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 22,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T08:59:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "admin",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T08:59:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "jdoe",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T08:59:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "svc_backup",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T08:59:08.042171",
+    "log_type": "web",
+    "src_ip": "192.168.1.22",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "status_code": 301,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T09:00:08.042171",
+    "log_type": "firewall",
+    "src_ip": "8.8.8.8",
+    "dst_ip": "192.168.1.15",
+    "dst_port": 53,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:00:08.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 443,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:00:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.15",
+    "dst_ip": "192.168.1.15",
+    "dst_port": 443,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:01:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "asharma",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:02:08.042171",
+    "log_type": "firewall",
+    "src_ip": "103.21.244.10",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 443,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:04:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "admin",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:04:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "rkumar",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:04:08.042171",
+    "log_type": "firewall",
+    "src_ip": "10.0.0.5",
+    "dst_ip": "192.168.1.22",
+    "dst_port": 3389,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:04:08.042171",
+    "log_type": "firewall",
+    "src_ip": "103.21.244.10",
+    "dst_ip": "192.168.1.22",
+    "dst_port": 3389,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:04:08.042171",
+    "log_type": "firewall",
+    "src_ip": "103.21.244.10",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 53,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:04:08.042171",
+    "log_type": "web",
+    "src_ip": "45.227.255.206",
+    "endpoint": "/login",
+    "method": "POST",
+    "status_code": 301,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T09:05:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "guest",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:06:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "asharma",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:06:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "admin",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:06:08.042171",
+    "log_type": "firewall",
+    "src_ip": "203.0.113.12",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 3389,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:06:08.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.22",
+    "dst_port": 53,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:06:08.042171",
+    "log_type": "web",
+    "src_ip": "10.0.0.5",
+    "endpoint": "/checkout",
+    "method": "GET",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T09:07:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "svc_backup",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:08:08.042171",
+    "log_type": "web",
+    "src_ip": "203.0.113.12",
+    "endpoint": "/dashboard",
+    "method": "GET",
+    "status_code": 301,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T09:09:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "svc_backup",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:09:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "svc_backup",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:09:08.042171",
+    "log_type": "firewall",
+    "src_ip": "8.8.8.8",
+    "dst_ip": "192.168.1.15",
+    "dst_port": 53,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:10:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.15",
+    "dst_ip": "192.168.1.22",
+    "dst_port": 443,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:11:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "asharma",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:11:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "svc_backup",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:11:08.042171",
+    "log_type": "firewall",
+    "src_ip": "45.227.255.206",
+    "dst_ip": "192.168.1.15",
+    "dst_port": 53,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:11:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.22",
+    "dst_ip": "192.168.1.15",
+    "dst_port": 80,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:11:08.042171",
+    "log_type": "web",
+    "src_ip": "8.8.8.8",
+    "endpoint": "/checkout",
+    "method": "POST",
+    "status_code": 301,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T09:12:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "jdoe",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:12:08.042171",
+    "log_type": "firewall",
+    "src_ip": "45.227.255.206",
+    "dst_ip": "10.0.0.5",
+    "dst_port": 443,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:12:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.15",
+    "dst_ip": "192.168.1.22",
+    "dst_port": 443,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:12:08.042171",
+    "log_type": "web",
+    "src_ip": "192.168.1.15",
+    "endpoint": "/admin",
+    "method": "GET",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T09:13:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "root",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:13:08.042171",
+    "log_type": "firewall",
+    "src_ip": "8.8.8.8",
+    "dst_ip": "192.168.1.22",
+    "dst_port": 80,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:13:08.042171",
+    "log_type": "firewall",
+    "src_ip": "203.0.113.12",
+    "dst_ip": "192.168.1.15",
+    "dst_port": 22,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:13:08.042171",
+    "log_type": "web",
+    "src_ip": "192.168.1.15",
+    "endpoint": "/login",
+    "method": "POST",
+    "status_code": 301,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T09:14:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "svc_backup",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:14:08.042171",
+    "log_type": "firewall",
+    "src_ip": "203.0.113.12",
+    "dst_ip": "192.168.1.15",
+    "dst_port": 443,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:15:08.042171",
+    "log_type": "firewall",
+    "src_ip": "45.227.255.206",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 3389,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:15:08.042171",
+    "log_type": "web",
+    "src_ip": "192.168.1.22",
+    "endpoint": "/login",
+    "method": "GET",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T09:16:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "svc_backup",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:16:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "root",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:16:08.042171",
+    "log_type": "firewall",
+    "src_ip": "10.0.0.5",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 22,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:16:08.042171",
+    "log_type": "web",
+    "src_ip": "45.227.255.206",
+    "endpoint": "/admin",
+    "method": "POST",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T09:17:08.042171",
+    "log_type": "web",
+    "src_ip": "8.8.8.8",
+    "endpoint": "/dashboard",
+    "method": "POST",
+    "status_code": 301,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T09:17:08.042171",
+    "log_type": "web",
+    "src_ip": "192.168.1.22",
+    "endpoint": "/dashboard",
+    "method": "GET",
+    "status_code": 301,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T09:17:08.042171",
+    "log_type": "web",
+    "src_ip": "203.0.113.12",
+    "endpoint": "/dashboard",
+    "method": "POST",
+    "status_code": 404,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T09:17:08.042171",
+    "log_type": "web",
+    "src_ip": "10.0.0.5",
+    "endpoint": "/checkout",
+    "method": "GET",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T09:18:08.042171",
+    "log_type": "firewall",
+    "src_ip": "45.227.255.206",
+    "dst_ip": "10.0.0.5",
+    "dst_port": 80,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:19:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "root",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:19:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "svc_backup",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:19:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "asharma",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:19:08.042171",
+    "log_type": "firewall",
+    "src_ip": "45.227.255.206",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 22,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:19:08.042171",
+    "log_type": "web",
+    "src_ip": "203.0.113.12",
+    "endpoint": "/checkout",
+    "method": "GET",
+    "status_code": 301,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T09:20:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "svc_backup",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:20:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.10",
+    "dst_ip": "192.168.1.22",
+    "dst_port": 53,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:20:08.042171",
+    "log_type": "web",
+    "src_ip": "103.21.244.10",
+    "endpoint": "/dashboard",
+    "method": "GET",
+    "status_code": 404,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T09:20:08.042171",
+    "log_type": "web",
+    "src_ip": "45.227.255.206",
+    "endpoint": "/wp-admin",
+    "method": "GET",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T09:21:08.042171",
+    "log_type": "auth",
+    "event": "login_failed",
+    "user": "admin",
+    "src_ip": "185.220.101.5",
+    "status": "FAILED"
+  },
+  {
+    "timestamp": "2026-06-19T09:21:08.042171",
+    "log_type": "firewall",
+    "src_ip": "185.220.101.5",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 3389,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:21:08.042171",
+    "log_type": "firewall",
+    "src_ip": "103.21.244.10",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 3389,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:21:16.042171",
+    "log_type": "auth",
+    "event": "login_failed",
+    "user": "admin",
+    "src_ip": "185.220.101.5",
+    "status": "FAILED"
+  },
+  {
+    "timestamp": "2026-06-19T09:21:24.042171",
+    "log_type": "auth",
+    "event": "login_failed",
+    "user": "admin",
+    "src_ip": "185.220.101.5",
+    "status": "FAILED"
+  },
+  {
+    "timestamp": "2026-06-19T09:21:32.042171",
+    "log_type": "auth",
+    "event": "login_failed",
+    "user": "admin",
+    "src_ip": "185.220.101.5",
+    "status": "FAILED"
+  },
+  {
+    "timestamp": "2026-06-19T09:21:40.042171",
+    "log_type": "auth",
+    "event": "login_failed",
+    "user": "admin",
+    "src_ip": "185.220.101.5",
+    "status": "FAILED"
+  },
+  {
+    "timestamp": "2026-06-19T09:21:48.042171",
+    "log_type": "auth",
+    "event": "login_failed",
+    "user": "admin",
+    "src_ip": "185.220.101.5",
+    "status": "FAILED"
+  },
+  {
+    "timestamp": "2026-06-19T09:21:56.042171",
+    "log_type": "auth",
+    "event": "login_failed",
+    "user": "admin",
+    "src_ip": "185.220.101.5",
+    "status": "FAILED"
+  },
+  {
+    "timestamp": "2026-06-19T09:22:04.042171",
+    "log_type": "auth",
+    "event": "login_failed",
+    "user": "admin",
+    "src_ip": "185.220.101.5",
+    "status": "FAILED"
+  },
+  {
+    "timestamp": "2026-06-19T09:22:08.042171",
+    "log_type": "firewall",
+    "src_ip": "203.0.113.12",
+    "dst_ip": "10.0.0.5",
+    "dst_port": 443,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:22:08.042171",
+    "log_type": "web",
+    "src_ip": "45.227.255.206",
+    "endpoint": "/login",
+    "method": "GET",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T09:22:12.042171",
+    "log_type": "auth",
+    "event": "login_failed",
+    "user": "admin",
+    "src_ip": "185.220.101.5",
+    "status": "FAILED"
+  },
+  {
+    "timestamp": "2026-06-19T09:22:20.042171",
+    "log_type": "auth",
+    "event": "login_failed",
+    "user": "admin",
+    "src_ip": "185.220.101.5",
+    "status": "FAILED"
+  },
+  {
+    "timestamp": "2026-06-19T09:22:28.042171",
+    "log_type": "auth",
+    "event": "login_failed",
+    "user": "admin",
+    "src_ip": "185.220.101.5",
+    "status": "FAILED"
+  },
+  {
+    "timestamp": "2026-06-19T09:22:36.042171",
+    "log_type": "auth",
+    "event": "login_failed",
+    "user": "admin",
+    "src_ip": "185.220.101.5",
+    "status": "FAILED"
+  },
+  {
+    "timestamp": "2026-06-19T09:22:44.042171",
+    "log_type": "auth",
+    "event": "login_failed",
+    "user": "admin",
+    "src_ip": "185.220.101.5",
+    "status": "FAILED"
+  },
+  {
+    "timestamp": "2026-06-19T09:22:52.042171",
+    "log_type": "auth",
+    "event": "login_failed",
+    "user": "admin",
+    "src_ip": "185.220.101.5",
+    "status": "FAILED"
+  },
+  {
+    "timestamp": "2026-06-19T09:23:00.042171",
+    "log_type": "auth",
+    "event": "login_failed",
+    "user": "admin",
+    "src_ip": "185.220.101.5",
+    "status": "FAILED"
+  },
+  {
+    "timestamp": "2026-06-19T09:23:08.042171",
+    "log_type": "auth",
+    "event": "login_failed",
+    "user": "admin",
+    "src_ip": "185.220.101.5",
+    "status": "FAILED"
+  },
+  {
+    "timestamp": "2026-06-19T09:23:08.042171",
+    "log_type": "firewall",
+    "src_ip": "185.220.101.5",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 53,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:23:08.042171",
+    "log_type": "firewall",
+    "src_ip": "8.8.8.8",
+    "dst_ip": "192.168.1.15",
+    "dst_port": 53,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:23:16.042171",
+    "log_type": "auth",
+    "event": "login_failed",
+    "user": "admin",
+    "src_ip": "185.220.101.5",
+    "status": "FAILED"
+  },
+  {
+    "timestamp": "2026-06-19T09:23:24.042171",
+    "log_type": "auth",
+    "event": "login_failed",
+    "user": "admin",
+    "src_ip": "185.220.101.5",
+    "status": "FAILED"
+  },
+  {
+    "timestamp": "2026-06-19T09:23:32.042171",
+    "log_type": "auth",
+    "event": "login_failed",
+    "user": "admin",
+    "src_ip": "185.220.101.5",
+    "status": "FAILED"
+  },
+  {
+    "timestamp": "2026-06-19T09:23:40.042171",
+    "log_type": "auth",
+    "event": "login_failed",
+    "user": "admin",
+    "src_ip": "185.220.101.5",
+    "status": "FAILED"
+  },
+  {
+    "timestamp": "2026-06-19T09:23:48.042171",
+    "log_type": "auth",
+    "event": "login_failed",
+    "user": "admin",
+    "src_ip": "185.220.101.5",
+    "status": "FAILED"
+  },
+  {
+    "timestamp": "2026-06-19T09:23:56.042171",
+    "log_type": "auth",
+    "event": "login_failed",
+    "user": "admin",
+    "src_ip": "185.220.101.5",
+    "status": "FAILED"
+  },
+  {
+    "timestamp": "2026-06-19T09:24:04.042171",
+    "log_type": "auth",
+    "event": "login_failed",
+    "user": "admin",
+    "src_ip": "185.220.101.5",
+    "status": "FAILED"
+  },
+  {
+    "timestamp": "2026-06-19T09:24:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "guest",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:24:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "svc_backup",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:24:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "admin",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:24:08.042171",
+    "log_type": "web",
+    "src_ip": "10.0.0.5",
+    "endpoint": "/admin",
+    "method": "GET",
+    "status_code": 404,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T09:24:12.042171",
+    "log_type": "auth",
+    "event": "login_failed",
+    "user": "admin",
+    "src_ip": "185.220.101.5",
+    "status": "FAILED"
+  },
+  {
+    "timestamp": "2026-06-19T09:24:20.042171",
+    "log_type": "auth",
+    "event": "login_failed",
+    "user": "admin",
+    "src_ip": "185.220.101.5",
+    "status": "FAILED"
+  },
+  {
+    "timestamp": "2026-06-19T09:24:28.042171",
+    "log_type": "auth",
+    "event": "login_failed",
+    "user": "admin",
+    "src_ip": "185.220.101.5",
+    "status": "FAILED"
+  },
+  {
+    "timestamp": "2026-06-19T09:24:36.042171",
+    "log_type": "auth",
+    "event": "login_failed",
+    "user": "admin",
+    "src_ip": "185.220.101.5",
+    "status": "FAILED"
+  },
+  {
+    "timestamp": "2026-06-19T09:24:44.042171",
+    "log_type": "auth",
+    "event": "login_failed",
+    "user": "admin",
+    "src_ip": "185.220.101.5",
+    "status": "FAILED"
+  },
+  {
+    "timestamp": "2026-06-19T09:24:52.042171",
+    "log_type": "auth",
+    "event": "login_failed",
+    "user": "admin",
+    "src_ip": "185.220.101.5",
+    "status": "FAILED"
+  },
+  {
+    "timestamp": "2026-06-19T09:25:00.042171",
+    "log_type": "auth",
+    "event": "login_failed",
+    "user": "admin",
+    "src_ip": "185.220.101.5",
+    "status": "FAILED"
+  },
+  {
+    "timestamp": "2026-06-19T09:25:08.042171",
+    "log_type": "auth",
+    "event": "login_failed",
+    "user": "admin",
+    "src_ip": "185.220.101.5",
+    "status": "FAILED"
+  },
+  {
+    "timestamp": "2026-06-19T09:25:08.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "10.0.0.5",
+    "dst_port": 443,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:25:08.042171",
+    "log_type": "web",
+    "src_ip": "192.168.1.15",
+    "endpoint": "/checkout",
+    "method": "GET",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T09:25:16.042171",
+    "log_type": "auth",
+    "event": "login_failed",
+    "user": "admin",
+    "src_ip": "185.220.101.5",
+    "status": "FAILED"
+  },
+  {
+    "timestamp": "2026-06-19T09:25:24.042171",
+    "log_type": "auth",
+    "event": "login_failed",
+    "user": "admin",
+    "src_ip": "185.220.101.5",
+    "status": "FAILED"
+  },
+  {
+    "timestamp": "2026-06-19T09:25:32.042171",
+    "log_type": "auth",
+    "event": "login_failed",
+    "user": "admin",
+    "src_ip": "185.220.101.5",
+    "status": "FAILED"
+  },
+  {
+    "timestamp": "2026-06-19T09:25:40.042171",
+    "log_type": "auth",
+    "event": "login_failed",
+    "user": "admin",
+    "src_ip": "185.220.101.5",
+    "status": "FAILED"
+  },
+  {
+    "timestamp": "2026-06-19T09:26:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "jdoe",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:26:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "guest",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:26:08.042171",
+    "log_type": "firewall",
+    "src_ip": "203.0.113.12",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 3389,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:26:08.042171",
+    "log_type": "web",
+    "src_ip": "10.0.0.5",
+    "endpoint": "/login",
+    "method": "GET",
+    "status_code": 404,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T09:27:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "root",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:28:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.22",
+    "dst_ip": "10.0.0.5",
+    "dst_port": 3389,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:29:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "asharma",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:29:08.042171",
+    "log_type": "web",
+    "src_ip": "45.227.255.206",
+    "endpoint": "/wp-admin",
+    "method": "POST",
+    "status_code": 301,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T09:30:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.10",
+    "dst_ip": "192.168.1.15",
+    "dst_port": 3389,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:31:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "root",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:31:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "svc_backup",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:31:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.22",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 3389,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:31:08.042171",
+    "log_type": "web",
+    "src_ip": "8.8.8.8",
+    "endpoint": "/checkout",
+    "method": "GET",
+    "status_code": 404,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T09:32:08.042171",
+    "log_type": "firewall",
+    "src_ip": "103.21.244.10",
+    "dst_ip": "192.168.1.22",
+    "dst_port": 443,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:33:08.042171",
+    "log_type": "firewall",
+    "src_ip": "203.0.113.12",
+    "dst_ip": "10.0.0.5",
+    "dst_port": 80,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:36:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "guest",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:36:08.042171",
+    "log_type": "firewall",
+    "src_ip": "8.8.8.8",
+    "dst_ip": "192.168.1.22",
+    "dst_port": 22,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:37:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "root",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:37:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "admin",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:37:08.042171",
+    "log_type": "firewall",
+    "src_ip": "185.220.101.5",
+    "dst_ip": "10.0.0.5",
+    "dst_port": 53,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:37:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.22",
+    "dst_ip": "192.168.1.15",
+    "dst_port": 80,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:38:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "root",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:38:08.042171",
+    "log_type": "firewall",
+    "src_ip": "185.220.101.5",
+    "dst_ip": "192.168.1.15",
+    "dst_port": 80,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:38:08.042171",
+    "log_type": "firewall",
+    "src_ip": "185.220.101.5",
+    "dst_ip": "192.168.1.22",
+    "dst_port": 443,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:38:08.042171",
+    "log_type": "web",
+    "src_ip": "45.227.255.206",
+    "endpoint": "/dashboard",
+    "method": "POST",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T09:39:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "admin",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:39:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "jdoe",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:39:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "root",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:39:08.042171",
+    "log_type": "firewall",
+    "src_ip": "185.220.101.5",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 80,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:39:08.042171",
+    "log_type": "firewall",
+    "src_ip": "8.8.8.8",
+    "dst_ip": "192.168.1.22",
+    "dst_port": 53,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:39:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.15",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 443,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:41:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "svc_backup",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:42:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "guest",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:43:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "svc_backup",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:43:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "jdoe",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:43:08.042171",
+    "log_type": "web",
+    "src_ip": "8.8.8.8",
+    "endpoint": "/login",
+    "method": "POST",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T09:44:08.042171",
+    "log_type": "firewall",
+    "src_ip": "45.227.255.206",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 80,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:45:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "svc_backup",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:45:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "guest",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:46:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "rkumar",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:46:08.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 20,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:46:08.042171",
+    "log_type": "web",
+    "src_ip": "8.8.8.8",
+    "endpoint": "/admin",
+    "method": "POST",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T09:46:10.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 21,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:46:12.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 22,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:46:14.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 23,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:46:16.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 24,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:46:18.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 25,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:46:20.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 26,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:46:22.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 27,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:46:24.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 28,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:46:26.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 29,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:46:28.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 30,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:46:30.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 31,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:46:32.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 32,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:46:34.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 33,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:46:36.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 34,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:46:38.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 35,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:46:40.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 36,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:46:42.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 37,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:46:44.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 38,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:46:46.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 39,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:46:48.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 40,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:46:50.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 41,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:46:52.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 42,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:46:54.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 43,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:46:56.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 44,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:46:58.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 45,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:47:00.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 46,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:47:02.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 47,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:47:04.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 48,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:47:06.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 49,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:47:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.15",
+    "dst_ip": "10.0.0.5",
+    "dst_port": 22,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:47:08.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 50,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:47:10.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 51,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:47:12.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 52,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:47:14.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 53,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:47:16.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 54,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:47:18.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 55,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:47:20.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 56,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:47:22.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 57,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:47:24.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 58,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:47:26.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 59,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:47:28.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 60,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:47:30.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 61,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:47:32.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 62,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:47:34.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 63,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:47:36.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 64,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:47:38.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 65,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:47:40.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 66,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:47:42.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 67,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:47:44.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 68,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:47:46.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 69,
+    "action": "DENY"
+  },
+  {
+    "timestamp": "2026-06-19T09:48:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "admin",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:48:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "admin",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:48:08.042171",
+    "log_type": "web",
+    "src_ip": "185.220.101.5",
+    "endpoint": "/login",
+    "method": "GET",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T09:49:08.042171",
+    "log_type": "web",
+    "src_ip": "192.168.1.15",
+    "endpoint": "/wp-admin",
+    "method": "GET",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T09:50:08.042171",
+    "log_type": "firewall",
+    "src_ip": "45.227.255.206",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 80,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:50:08.042171",
+    "log_type": "web",
+    "src_ip": "192.168.1.15",
+    "endpoint": "/dashboard",
+    "method": "GET",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T09:51:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "asharma",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:51:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "jdoe",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:51:08.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 22,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:52:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "svc_backup",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:52:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.15",
+    "dst_ip": "10.0.0.5",
+    "dst_port": 3389,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:52:08.042171",
+    "log_type": "firewall",
+    "src_ip": "8.8.8.8",
+    "dst_ip": "10.0.0.5",
+    "dst_port": 443,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:52:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.22",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 53,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:53:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "root",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:53:08.042171",
+    "log_type": "firewall",
+    "src_ip": "8.8.8.8",
+    "dst_ip": "192.168.1.22",
+    "dst_port": 443,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:54:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "jdoe",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:54:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "root",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:55:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "root",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:55:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "rkumar",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:55:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "guest",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:55:08.042171",
+    "log_type": "web",
+    "src_ip": "192.168.1.15",
+    "endpoint": "/dashboard",
+    "method": "POST",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T09:56:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "admin",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:57:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "rkumar",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:57:08.042171",
+    "log_type": "web",
+    "src_ip": "192.168.1.22",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "status_code": 301,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T09:58:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.10",
+    "dst_ip": "10.0.0.5",
+    "dst_port": 80,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:58:08.042171",
+    "log_type": "web",
+    "src_ip": "103.21.244.10",
+    "endpoint": "/admin",
+    "method": "GET",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T09:59:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "rkumar",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:59:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "guest",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T09:59:08.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "10.0.0.5",
+    "dst_port": 22,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T09:59:08.042171",
+    "log_type": "web",
+    "src_ip": "185.220.101.5",
+    "endpoint": "/login",
+    "method": "GET",
+    "status_code": 301,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T10:00:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "asharma",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:00:08.042171",
+    "log_type": "firewall",
+    "src_ip": "185.220.101.5",
+    "dst_ip": "192.168.1.22",
+    "dst_port": 80,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:00:08.042171",
+    "log_type": "web",
+    "src_ip": "10.0.0.5",
+    "endpoint": "/dashboard",
+    "method": "GET",
+    "status_code": 301,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T10:00:08.042171",
+    "log_type": "web",
+    "src_ip": "45.227.255.206",
+    "endpoint": "/admin",
+    "method": "POST",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T10:01:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.15",
+    "dst_ip": "10.0.0.5",
+    "dst_port": 22,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:03:08.042171",
+    "log_type": "web",
+    "src_ip": "8.8.8.8",
+    "endpoint": "/login",
+    "method": "POST",
+    "status_code": 404,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T10:05:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "jdoe",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:06:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "rkumar",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:06:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "rkumar",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:06:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.15",
+    "dst_ip": "192.168.1.15",
+    "dst_port": 53,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:06:08.042171",
+    "log_type": "web",
+    "src_ip": "8.8.8.8",
+    "endpoint": "/admin",
+    "method": "POST",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T10:07:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "asharma",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:07:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.10",
+    "dst_ip": "192.168.1.22",
+    "dst_port": 80,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:08:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "asharma",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:08:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "root",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:08:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.15",
+    "dst_ip": "10.0.0.5",
+    "dst_port": 443,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:08:08.042171",
+    "log_type": "web",
+    "src_ip": "185.220.101.5",
+    "endpoint": "/login",
+    "method": "POST",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T10:09:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "rkumar",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:10:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.22",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 22,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:10:08.042171",
+    "log_type": "firewall",
+    "src_ip": "185.220.101.5",
+    "dst_ip": "10.0.0.5",
+    "dst_port": 53,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:10:08.042171",
+    "log_type": "firewall",
+    "src_ip": "185.220.101.5",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 443,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:10:08.042171",
+    "log_type": "web",
+    "src_ip": "192.168.1.22",
+    "endpoint": "/checkout",
+    "method": "GET",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T10:10:08.042171",
+    "log_type": "web",
+    "src_ip": "192.168.1.10",
+    "endpoint": "/wp-admin",
+    "method": "POST",
+    "status_code": 301,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T10:12:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "asharma",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:12:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "jdoe",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:13:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "root",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:13:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "admin",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:13:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "admin",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:13:08.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 3389,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:13:08.042171",
+    "log_type": "firewall",
+    "src_ip": "10.0.0.5",
+    "dst_ip": "192.168.1.22",
+    "dst_port": 53,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:13:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.15",
+    "dst_ip": "192.168.1.15",
+    "dst_port": 443,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:13:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.22",
+    "dst_ip": "192.168.1.15",
+    "dst_port": 443,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:14:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "asharma",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:14:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "root",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:14:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.10",
+    "dst_ip": "10.0.0.5",
+    "dst_port": 53,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:14:08.042171",
+    "log_type": "web",
+    "src_ip": "10.0.0.5",
+    "endpoint": "/wp-admin",
+    "method": "GET",
+    "status_code": 301,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T10:15:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "jdoe",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:15:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "guest",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:15:08.042171",
+    "log_type": "firewall",
+    "src_ip": "10.0.0.5",
+    "dst_ip": "10.0.0.5",
+    "dst_port": 53,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:15:08.042171",
+    "log_type": "web",
+    "src_ip": "103.21.244.10",
+    "endpoint": "/dashboard",
+    "method": "POST",
+    "status_code": 404,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T10:16:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "jdoe",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:16:08.042171",
+    "log_type": "web",
+    "src_ip": "45.227.255.206",
+    "endpoint": "/login",
+    "method": "POST",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T10:16:08.042171",
+    "log_type": "web",
+    "src_ip": "45.227.255.206",
+    "endpoint": "/login?user=' OR '1'='1",
+    "method": "GET",
+    "status_code": 500,
+    "user_agent": "sqlmap/1.6"
+  },
+  {
+    "timestamp": "2026-06-19T10:17:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "rkumar",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:17:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "root",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:17:08.042171",
+    "log_type": "firewall",
+    "src_ip": "10.0.0.5",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 3389,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:17:08.042171",
+    "log_type": "web",
+    "src_ip": "45.227.255.206",
+    "endpoint": "/login?user=' UNION SELECT NULL--",
+    "method": "GET",
+    "status_code": 500,
+    "user_agent": "sqlmap/1.6"
+  },
+  {
+    "timestamp": "2026-06-19T10:18:08.042171",
+    "log_type": "firewall",
+    "src_ip": "8.8.8.8",
+    "dst_ip": "192.168.1.22",
+    "dst_port": 22,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:18:08.042171",
+    "log_type": "firewall",
+    "src_ip": "45.227.255.206",
+    "dst_ip": "10.0.0.5",
+    "dst_port": 53,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:18:08.042171",
+    "log_type": "web",
+    "src_ip": "45.227.255.206",
+    "endpoint": "/login?user=admin'--",
+    "method": "GET",
+    "status_code": 500,
+    "user_agent": "sqlmap/1.6"
+  },
+  {
+    "timestamp": "2026-06-19T10:19:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "guest",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:19:08.042171",
+    "log_type": "web",
+    "src_ip": "45.227.255.206",
+    "endpoint": "/login?user=1; DROP TABLE users",
+    "method": "GET",
+    "status_code": 500,
+    "user_agent": "sqlmap/1.6"
+  },
+  {
+    "timestamp": "2026-06-19T10:20:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "asharma",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:20:08.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 80,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:20:08.042171",
+    "log_type": "web",
+    "src_ip": "10.0.0.5",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "status_code": 404,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T10:21:08.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 22,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:21:08.042171",
+    "log_type": "web",
+    "src_ip": "192.168.1.15",
+    "endpoint": "/dashboard",
+    "method": "GET",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T10:22:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "asharma",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:22:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "rkumar",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:22:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "asharma",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:22:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.10",
+    "dst_ip": "192.168.1.15",
+    "dst_port": 22,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:22:08.042171",
+    "log_type": "firewall",
+    "src_ip": "8.8.8.8",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 3389,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:22:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.22",
+    "dst_ip": "192.168.1.22",
+    "dst_port": 53,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:22:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.15",
+    "dst_ip": "192.168.1.15",
+    "dst_port": 53,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:22:08.042171",
+    "log_type": "web",
+    "src_ip": "192.168.1.10",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "status_code": 404,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T10:23:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.22",
+    "dst_ip": "192.168.1.15",
+    "dst_port": 80,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:24:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "jdoe",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:24:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "root",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:24:08.042171",
+    "log_type": "firewall",
+    "src_ip": "45.227.255.206",
+    "dst_ip": "192.168.1.22",
+    "dst_port": 22,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:24:08.042171",
+    "log_type": "firewall",
+    "src_ip": "10.0.0.5",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 80,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:25:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "svc_backup",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:25:08.042171",
+    "log_type": "web",
+    "src_ip": "103.21.244.10",
+    "endpoint": "/checkout",
+    "method": "POST",
+    "status_code": 404,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T10:26:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.15",
+    "dst_ip": "10.0.0.5",
+    "dst_port": 80,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:27:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "jdoe",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:27:08.042171",
+    "log_type": "web",
+    "src_ip": "8.8.8.8",
+    "endpoint": "/checkout",
+    "method": "POST",
+    "status_code": 404,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T10:27:08.042171",
+    "log_type": "web",
+    "src_ip": "103.21.244.10",
+    "endpoint": "/dashboard",
+    "method": "GET",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T10:28:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "rkumar",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:28:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.22",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 443,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:29:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "svc_backup",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:29:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "rkumar",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:29:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "admin",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:29:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.10",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 3389,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:29:08.042171",
+    "log_type": "firewall",
+    "src_ip": "45.227.255.206",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 3389,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:30:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "svc_backup",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:30:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "svc_backup",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:31:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "admin",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:31:08.042171",
+    "log_type": "firewall",
+    "src_ip": "185.220.101.5",
+    "dst_ip": "192.168.1.15",
+    "dst_port": 22,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:31:08.042171",
+    "log_type": "web",
+    "src_ip": "10.0.0.5",
+    "endpoint": "/wp-admin",
+    "method": "GET",
+    "status_code": 301,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T10:32:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "guest",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:32:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "svc_backup",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:32:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "jdoe",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:32:08.042171",
+    "log_type": "web",
+    "src_ip": "8.8.8.8",
+    "endpoint": "/dashboard",
+    "method": "GET",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T10:32:08.042171",
+    "log_type": "web",
+    "src_ip": "192.168.1.15",
+    "endpoint": "/login",
+    "method": "POST",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T10:32:08.042171",
+    "log_type": "web",
+    "src_ip": "103.21.244.10",
+    "endpoint": "/checkout",
+    "method": "POST",
+    "status_code": 404,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T10:33:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "guest",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:33:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "svc_backup",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:33:08.042171",
+    "log_type": "firewall",
+    "src_ip": "203.0.113.12",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 80,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:33:08.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 3389,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:34:08.042171",
+    "log_type": "web",
+    "src_ip": "45.227.255.206",
+    "endpoint": "/dashboard",
+    "method": "GET",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T10:35:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "root",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:35:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "asharma",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:35:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.22",
+    "dst_ip": "10.0.0.5",
+    "dst_port": 3389,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:35:08.042171",
+    "log_type": "web",
+    "src_ip": "45.227.255.206",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T10:35:08.042171",
+    "log_type": "web",
+    "src_ip": "103.21.244.10",
+    "endpoint": "/admin",
+    "method": "POST",
+    "status_code": 301,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T10:36:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "guest",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:36:08.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.15",
+    "dst_port": 443,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:36:08.042171",
+    "log_type": "firewall",
+    "src_ip": "185.220.101.5",
+    "dst_ip": "192.168.1.15",
+    "dst_port": 22,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:37:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "guest",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:37:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "asharma",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:37:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "root",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:37:08.042171",
+    "log_type": "firewall",
+    "src_ip": "103.21.244.10",
+    "dst_ip": "192.168.1.15",
+    "dst_port": 443,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:37:08.042171",
+    "log_type": "web",
+    "src_ip": "103.21.244.10",
+    "endpoint": "/wp-admin",
+    "method": "GET",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T10:38:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "asharma",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:38:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.15",
+    "dst_ip": "192.168.1.22",
+    "dst_port": 3389,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:39:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "asharma",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:39:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "asharma",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:40:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.10",
+    "dst_ip": "192.168.1.22",
+    "dst_port": 443,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:41:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "asharma",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:41:08.042171",
+    "log_type": "firewall",
+    "src_ip": "185.220.101.5",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 443,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:41:08.042171",
+    "log_type": "web",
+    "src_ip": "8.8.8.8",
+    "endpoint": "/login",
+    "method": "GET",
+    "status_code": 404,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T10:42:08.042171",
+    "log_type": "firewall",
+    "src_ip": "103.21.244.10",
+    "dst_ip": "192.168.1.15",
+    "dst_port": 443,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:42:08.042171",
+    "log_type": "web",
+    "src_ip": "198.51.100.4",
+    "endpoint": "/dashboard",
+    "method": "GET",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T10:42:08.042171",
+    "log_type": "web",
+    "src_ip": "185.220.101.5",
+    "endpoint": "/checkout",
+    "method": "POST",
+    "status_code": 301,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T10:42:08.042171",
+    "log_type": "web",
+    "src_ip": "45.227.255.206",
+    "endpoint": "/checkout",
+    "method": "GET",
+    "status_code": 404,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T10:43:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "jdoe",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:43:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "jdoe",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:43:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "jdoe",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:43:08.042171",
+    "log_type": "web",
+    "src_ip": "198.51.100.4",
+    "endpoint": "/checkout",
+    "method": "POST",
+    "status_code": 404,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T10:44:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "rkumar",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:44:08.042171",
+    "log_type": "firewall",
+    "src_ip": "8.8.8.8",
+    "dst_ip": "192.168.1.22",
+    "dst_port": 443,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:45:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "rkumar",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:46:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "asharma",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:46:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.15",
+    "dst_ip": "10.0.0.5",
+    "dst_port": 3389,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:46:08.042171",
+    "log_type": "web",
+    "src_ip": "192.168.1.15",
+    "endpoint": "/checkout",
+    "method": "POST",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T10:47:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "asharma",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:47:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "admin",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:47:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "admin",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:47:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "asharma",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:48:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "rkumar",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:48:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "jdoe",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:48:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.15",
+    "dst_ip": "192.168.1.22",
+    "dst_port": 443,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:48:08.042171",
+    "log_type": "web",
+    "src_ip": "10.0.0.5",
+    "endpoint": "/wp-admin",
+    "method": "GET",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T10:49:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "svc_backup",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:49:08.042171",
+    "log_type": "firewall",
+    "src_ip": "45.227.255.206",
+    "dst_ip": "10.0.0.5",
+    "dst_port": 22,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:49:08.042171",
+    "log_type": "firewall",
+    "src_ip": "8.8.8.8",
+    "dst_ip": "192.168.1.15",
+    "dst_port": 22,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:49:08.042171",
+    "log_type": "web",
+    "src_ip": "103.21.244.10",
+    "endpoint": "/admin",
+    "method": "GET",
+    "status_code": 301,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T10:50:08.042171",
+    "log_type": "firewall",
+    "src_ip": "203.0.113.12",
+    "dst_ip": "192.168.1.15",
+    "dst_port": 80,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:50:08.042171",
+    "log_type": "web",
+    "src_ip": "10.0.0.5",
+    "endpoint": "/wp-admin",
+    "method": "GET",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T10:51:08.042171",
+    "log_type": "web",
+    "src_ip": "103.21.244.10",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T10:51:08.042171",
+    "log_type": "web",
+    "src_ip": "10.0.0.5",
+    "endpoint": "/checkout",
+    "method": "POST",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T10:52:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "jdoe",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:53:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "rkumar",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:53:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "rkumar",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:53:08.042171",
+    "log_type": "firewall",
+    "src_ip": "8.8.8.8",
+    "dst_ip": "192.168.1.15",
+    "dst_port": 22,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:54:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "svc_backup",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:54:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "rkumar",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:55:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "rkumar",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:55:08.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.15",
+    "dst_port": 53,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T10:56:08.042171",
+    "log_type": "web",
+    "src_ip": "198.51.100.4",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T10:57:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "svc_backup",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:57:08.042171",
+    "log_type": "web",
+    "src_ip": "192.168.1.15",
+    "endpoint": "/checkout",
+    "method": "POST",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T10:57:08.042171",
+    "log_type": "web",
+    "src_ip": "45.227.255.206",
+    "endpoint": "/wp-admin",
+    "method": "GET",
+    "status_code": 404,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T10:58:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "asharma",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:58:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "jdoe",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T10:58:08.042171",
+    "log_type": "web",
+    "src_ip": "192.168.1.15",
+    "endpoint": "/api/users",
+    "method": "POST",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T10:58:08.042171",
+    "log_type": "web",
+    "src_ip": "103.21.244.10",
+    "endpoint": "/wp-admin",
+    "method": "GET",
+    "status_code": 301,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T10:59:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "root",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T11:00:08.042171",
+    "log_type": "web",
+    "src_ip": "203.0.113.12",
+    "endpoint": "/wp-admin",
+    "method": "POST",
+    "status_code": 301,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T11:01:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "svc_backup",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T11:01:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.22",
+    "dst_ip": "192.168.1.22",
+    "dst_port": 80,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T11:01:08.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 22,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T11:01:08.042171",
+    "log_type": "web",
+    "src_ip": "10.0.0.5",
+    "endpoint": "/admin",
+    "method": "POST",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T11:01:08.042171",
+    "log_type": "web",
+    "src_ip": "198.51.100.4",
+    "endpoint": "/dashboard",
+    "method": "POST",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T11:02:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "rkumar",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T11:02:08.042171",
+    "log_type": "web",
+    "src_ip": "203.0.113.12",
+    "endpoint": "/checkout",
+    "method": "GET",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T11:03:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "admin",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T11:03:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "guest",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T11:03:08.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.15",
+    "dst_port": 443,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T11:04:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "svc_backup",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T11:04:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.22",
+    "dst_ip": "192.168.1.22",
+    "dst_port": 53,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T11:04:08.042171",
+    "log_type": "web",
+    "src_ip": "192.168.1.15",
+    "endpoint": "/api/users",
+    "method": "POST",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T11:04:08.042171",
+    "log_type": "web",
+    "src_ip": "8.8.8.8",
+    "endpoint": "/login",
+    "method": "GET",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T11:05:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "svc_backup",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T11:06:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "rkumar",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T11:06:08.042171",
+    "log_type": "firewall",
+    "src_ip": "8.8.8.8",
+    "dst_ip": "192.168.1.22",
+    "dst_port": 443,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T11:06:08.042171",
+    "log_type": "web",
+    "src_ip": "198.51.100.4",
+    "endpoint": "/dashboard",
+    "method": "GET",
+    "status_code": 404,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T11:07:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "guest",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T11:07:08.042171",
+    "log_type": "firewall",
+    "src_ip": "45.227.255.206",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 22,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T11:07:08.042171",
+    "log_type": "web",
+    "src_ip": "185.220.101.5",
+    "endpoint": "/checkout",
+    "method": "POST",
+    "status_code": 404,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T11:08:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "rkumar",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T11:08:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.10",
+    "dst_ip": "192.168.1.15",
+    "dst_port": 443,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T11:08:08.042171",
+    "log_type": "web",
+    "src_ip": "203.0.113.12",
+    "endpoint": "/login",
+    "method": "POST",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T11:08:08.042171",
+    "log_type": "web",
+    "src_ip": "203.0.113.12",
+    "endpoint": "/checkout",
+    "method": "POST",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T11:08:08.042171",
+    "log_type": "web",
+    "src_ip": "10.0.0.5",
+    "endpoint": "/wp-admin",
+    "method": "POST",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T11:09:08.042171",
+    "log_type": "firewall",
+    "src_ip": "203.0.113.12",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 22,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T11:09:08.042171",
+    "log_type": "web",
+    "src_ip": "8.8.8.8",
+    "endpoint": "/wp-admin",
+    "method": "GET",
+    "status_code": 301,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T11:09:08.042171",
+    "log_type": "web",
+    "src_ip": "185.220.101.5",
+    "endpoint": "/wp-admin",
+    "method": "POST",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T11:09:08.042171",
+    "log_type": "web",
+    "src_ip": "103.21.244.10",
+    "endpoint": "/checkout",
+    "method": "POST",
+    "status_code": 404,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T11:09:08.042171",
+    "log_type": "web",
+    "src_ip": "185.220.101.5",
+    "endpoint": "/admin",
+    "method": "GET",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T11:10:08.042171",
+    "log_type": "firewall",
+    "src_ip": "203.0.113.12",
+    "dst_ip": "192.168.1.15",
+    "dst_port": 22,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T11:11:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.22",
+    "dst_ip": "192.168.1.22",
+    "dst_port": 3389,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T11:11:08.042171",
+    "log_type": "firewall",
+    "src_ip": "185.220.101.5",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 22,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T11:11:08.042171",
+    "log_type": "web",
+    "src_ip": "45.227.255.206",
+    "endpoint": "/admin",
+    "method": "GET",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T11:12:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "svc_backup",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T11:12:08.042171",
+    "log_type": "web",
+    "src_ip": "10.0.0.5",
+    "endpoint": "/wp-admin",
+    "method": "POST",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T11:13:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "admin",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T11:13:08.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.22",
+    "dst_port": 80,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T11:13:08.042171",
+    "log_type": "web",
+    "src_ip": "8.8.8.8",
+    "endpoint": "/login",
+    "method": "GET",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T11:14:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "rkumar",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T11:15:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "root",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T11:15:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "guest",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T11:15:08.042171",
+    "log_type": "web",
+    "src_ip": "192.168.1.10",
+    "endpoint": "/dashboard",
+    "method": "GET",
+    "status_code": 404,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T11:16:08.042171",
+    "log_type": "web",
+    "src_ip": "192.168.1.22",
+    "endpoint": "/login",
+    "method": "GET",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T11:17:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "svc_backup",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T11:17:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "svc_backup",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T11:17:08.042171",
+    "log_type": "firewall",
+    "src_ip": "8.8.8.8",
+    "dst_ip": "10.0.0.5",
+    "dst_port": 3389,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T11:17:08.042171",
+    "log_type": "firewall",
+    "src_ip": "203.0.113.12",
+    "dst_ip": "192.168.1.22",
+    "dst_port": 80,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T11:18:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.22",
+    "dst_ip": "192.168.1.22",
+    "dst_port": 443,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T11:18:08.042171",
+    "log_type": "web",
+    "src_ip": "192.168.1.15",
+    "endpoint": "/wp-admin",
+    "method": "GET",
+    "status_code": 404,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T11:19:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.22",
+    "dst_ip": "192.168.1.15",
+    "dst_port": 53,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T11:19:08.042171",
+    "log_type": "web",
+    "src_ip": "45.227.255.206",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T11:20:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "svc_backup",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T11:20:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "asharma",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T11:20:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "root",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T11:20:08.042171",
+    "log_type": "firewall",
+    "src_ip": "185.220.101.5",
+    "dst_ip": "10.0.0.5",
+    "dst_port": 443,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T11:21:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "asharma",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T11:21:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "asharma",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T11:21:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "jdoe",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T11:22:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "root",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T11:22:08.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.22",
+    "dst_port": 80,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T11:23:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "admin",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T11:23:08.042171",
+    "log_type": "firewall",
+    "src_ip": "203.0.113.12",
+    "dst_ip": "192.168.1.15",
+    "dst_port": 22,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T11:23:08.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.22",
+    "dst_port": 443,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T11:24:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "root",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T11:24:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "guest",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T11:24:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "guest",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T11:24:08.042171",
+    "log_type": "firewall",
+    "src_ip": "103.21.244.10",
+    "dst_ip": "192.168.1.22",
+    "dst_port": 53,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T11:24:08.042171",
+    "log_type": "web",
+    "src_ip": "192.168.1.15",
+    "endpoint": "/login",
+    "method": "POST",
+    "status_code": 404,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T11:24:08.042171",
+    "log_type": "web",
+    "src_ip": "103.21.244.10",
+    "endpoint": "/login",
+    "method": "GET",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T11:25:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "guest",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T11:25:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "root",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T11:25:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "admin",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T11:25:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.22",
+    "dst_ip": "192.168.1.22",
+    "dst_port": 53,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T11:25:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.10",
+    "dst_ip": "10.0.0.5",
+    "dst_port": 443,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T11:26:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "asharma",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T11:26:08.042171",
+    "log_type": "web",
+    "src_ip": "192.168.1.10",
+    "endpoint": "/login",
+    "method": "POST",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T11:26:08.042171",
+    "log_type": "web",
+    "src_ip": "10.0.0.5",
+    "endpoint": "/wp-admin",
+    "method": "GET",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T11:27:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "rkumar",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T11:27:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.22",
+    "dst_ip": "192.168.1.15",
+    "dst_port": 53,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T11:27:08.042171",
+    "log_type": "firewall",
+    "src_ip": "198.51.100.4",
+    "dst_ip": "192.168.1.22",
+    "dst_port": 3389,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T11:27:08.042171",
+    "log_type": "web",
+    "src_ip": "192.168.1.22",
+    "endpoint": "/wp-admin",
+    "method": "GET",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T11:29:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "jdoe",
+    "src_ip": "10.0.0.5",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T11:29:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "root",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T11:29:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "rkumar",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T11:29:08.042171",
+    "log_type": "firewall",
+    "src_ip": "10.0.0.5",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 3389,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T11:29:08.042171",
+    "log_type": "web",
+    "src_ip": "45.227.255.206",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "status_code": 301,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T11:30:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "asharma",
+    "src_ip": "192.168.1.10",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T11:31:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "guest",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T11:31:08.042171",
+    "log_type": "web",
+    "src_ip": "10.0.0.5",
+    "endpoint": "/api/users",
+    "method": "POST",
+    "status_code": 301,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T11:32:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.10",
+    "dst_ip": "192.168.1.22",
+    "dst_port": 3389,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T11:32:08.042171",
+    "log_type": "web",
+    "src_ip": "203.0.113.12",
+    "endpoint": "/login",
+    "method": "POST",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T11:32:08.042171",
+    "log_type": "web",
+    "src_ip": "8.8.8.8",
+    "endpoint": "/wp-admin",
+    "method": "POST",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T11:33:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "asharma",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T11:33:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "guest",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T11:33:08.042171",
+    "log_type": "firewall",
+    "src_ip": "192.168.1.10",
+    "dst_ip": "10.0.0.5",
+    "dst_port": 22,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T11:33:08.042171",
+    "log_type": "web",
+    "src_ip": "10.0.0.5",
+    "endpoint": "/dashboard",
+    "method": "GET",
+    "status_code": 200,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T11:34:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "asharma",
+    "src_ip": "192.168.1.22",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T11:34:08.042171",
+    "log_type": "auth",
+    "event": "login_success",
+    "user": "admin",
+    "src_ip": "192.168.1.15",
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2026-06-19T11:34:08.042171",
+    "log_type": "web",
+    "src_ip": "192.168.1.15",
+    "endpoint": "/login",
+    "method": "GET",
+    "status_code": 301,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T11:35:08.042171",
+    "log_type": "firewall",
+    "src_ip": "103.21.244.10",
+    "dst_ip": "192.168.1.15",
+    "dst_port": 22,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T11:35:08.042171",
+    "log_type": "firewall",
+    "src_ip": "8.8.8.8",
+    "dst_ip": "10.0.0.5",
+    "dst_port": 22,
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-06-19T11:35:08.042171",
+    "log_type": "web",
+    "src_ip": "185.220.101.5",
+    "endpoint": "/wp-admin",
+    "method": "POST",
+    "status_code": 404,
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "timestamp": "2026-06-19T11:36:08.042171",
+    "log_type": "firewall",
+    "src_ip": "103.21.244.10",
+    "dst_ip": "192.168.1.10",
+    "dst_port": 22,
+    "action": "ALLOW"
+  }
+]

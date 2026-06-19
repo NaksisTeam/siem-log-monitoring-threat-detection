@@ -1,0 +1,74 @@
+[
+  {
+    "severity": "CRITICAL",
+    "category": "SQL Injection Attempt",
+    "description": "Malicious payload detected from 45.227.255.206 targeting /login?user=' OR '1'='1",
+    "src_ip": "45.227.255.206",
+    "first_seen": "2026-06-19T10:16:08.042171",
+    "last_seen": "2026-06-19T10:16:08.042171",
+    "event_count": 1
+  },
+  {
+    "severity": "CRITICAL",
+    "category": "SQL Injection Attempt",
+    "description": "Malicious payload detected from 45.227.255.206 targeting /login?user=' UNION SELECT NULL--",
+    "src_ip": "45.227.255.206",
+    "first_seen": "2026-06-19T10:17:08.042171",
+    "last_seen": "2026-06-19T10:17:08.042171",
+    "event_count": 1
+  },
+  {
+    "severity": "CRITICAL",
+    "category": "SQL Injection Attempt",
+    "description": "Malicious payload detected from 45.227.255.206 targeting /login?user=admin'--",
+    "src_ip": "45.227.255.206",
+    "first_seen": "2026-06-19T10:18:08.042171",
+    "last_seen": "2026-06-19T10:18:08.042171",
+    "event_count": 1
+  },
+  {
+    "severity": "CRITICAL",
+    "category": "SQL Injection Attempt",
+    "description": "Malicious payload detected from 45.227.255.206 targeting /login?user=1; DROP TABLE users",
+    "src_ip": "45.227.255.206",
+    "first_seen": "2026-06-19T10:19:08.042171",
+    "last_seen": "2026-06-19T10:19:08.042171",
+    "event_count": 1
+  },
+  {
+    "severity": "HIGH",
+    "category": "Brute Force Attack",
+    "description": "35 failed login attempts from 185.220.101.5 within 5 minutes (target user: admin)",
+    "src_ip": "185.220.101.5",
+    "first_seen": "2026-06-19T09:21:08.042171",
+    "last_seen": "2026-06-19T09:25:40.042171",
+    "event_count": 35
+  },
+  {
+    "severity": "HIGH",
+    "category": "Impossible Travel",
+    "description": "User 'asharma' logged in from 192.168.1.15 then 103.21.244.10 within 6.0 minutes",
+    "src_ip": "192.168.1.15 -> 103.21.244.10",
+    "first_seen": "2026-06-19T08:40:08.042171",
+    "last_seen": "2026-06-19T08:46:08.042171",
+    "event_count": 2
+  },
+  {
+    "severity": "HIGH",
+    "category": "Impossible Travel",
+    "description": "User 'asharma' logged in from 103.21.244.10 then 192.168.1.15 within 2.0 minutes",
+    "src_ip": "103.21.244.10 -> 192.168.1.15",
+    "first_seen": "2026-06-19T08:46:08.042171",
+    "last_seen": "2026-06-19T08:48:08.042171",
+    "event_count": 2
+  },
+  {
+    "severity": "HIGH",
+    "category": "Impossible Travel",
+    "description": "User 'asharma' logged in from 192.168.1.15 then 45.227.255.206 within 1.0 minutes",
+    "src_ip": "192.168.1.15 -> 45.227.255.206",
+    "first_seen": "2026-06-19T08:48:08.042171",
+    "last_seen": "2026-06-19T08:49:08.042171",
+    "event_count": 2
+  }
+]

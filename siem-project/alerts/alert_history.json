@@ -1,0 +1,1175 @@
+[
+  {
+    "scan_timestamp": "2026-06-19T11:35:48.061467",
+    "total_alerts": 121,
+    "alerts": [
+      {
+        "severity": "CRITICAL",
+        "category": "SQL Injection Attempt",
+        "description": "Malicious payload detected from 45.227.255.206 targeting /login?user=' OR '1'='1",
+        "src_ip": "45.227.255.206",
+        "first_seen": "2026-06-19T10:15:48.006489",
+        "last_seen": "2026-06-19T10:15:48.006489",
+        "event_count": 1
+      },
+      {
+        "severity": "CRITICAL",
+        "category": "SQL Injection Attempt",
+        "description": "Malicious payload detected from 45.227.255.206 targeting /login?user=' UNION SELECT NULL--",
+        "src_ip": "45.227.255.206",
+        "first_seen": "2026-06-19T10:16:48.006489",
+        "last_seen": "2026-06-19T10:16:48.006489",
+        "event_count": 1
+      },
+      {
+        "severity": "CRITICAL",
+        "category": "SQL Injection Attempt",
+        "description": "Malicious payload detected from 45.227.255.206 targeting /login?user=admin'--",
+        "src_ip": "45.227.255.206",
+        "first_seen": "2026-06-19T10:17:48.006489",
+        "last_seen": "2026-06-19T10:17:48.006489",
+        "event_count": 1
+      },
+      {
+        "severity": "CRITICAL",
+        "category": "SQL Injection Attempt",
+        "description": "Malicious payload detected from 45.227.255.206 targeting /login?user=1; DROP TABLE users",
+        "src_ip": "45.227.255.206",
+        "first_seen": "2026-06-19T10:18:48.006489",
+        "last_seen": "2026-06-19T10:18:48.006489",
+        "event_count": 1
+      },
+      {
+        "severity": "HIGH",
+        "category": "Brute Force Attack",
+        "description": "35 failed login attempts from 185.220.101.5 within 5 minutes (target user: admin)",
+        "src_ip": "185.220.101.5",
+        "first_seen": "2026-06-19T09:20:48.006489",
+        "last_seen": "2026-06-19T09:25:20.006489",
+        "event_count": 35
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'rkumar' logged in from 10.0.0.5 then 192.168.1.10 within 9.0 minutes",
+        "src_ip": "10.0.0.5 -> 192.168.1.10",
+        "first_seen": "2026-06-19T08:35:48.006489",
+        "last_seen": "2026-06-19T08:44:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'rkumar' logged in from 192.168.1.22 then 10.0.0.5 within 2.0 minutes",
+        "src_ip": "192.168.1.22 -> 10.0.0.5",
+        "first_seen": "2026-06-19T08:44:48.006489",
+        "last_seen": "2026-06-19T08:46:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'rkumar' logged in from 10.0.0.5 then 192.168.1.15 within 6.0 minutes",
+        "src_ip": "10.0.0.5 -> 192.168.1.15",
+        "first_seen": "2026-06-19T08:51:48.006489",
+        "last_seen": "2026-06-19T08:57:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'rkumar' logged in from 192.168.1.15 then 192.168.1.10 within 9.0 minutes",
+        "src_ip": "192.168.1.15 -> 192.168.1.10",
+        "first_seen": "2026-06-19T08:57:48.006489",
+        "last_seen": "2026-06-19T09:06:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'rkumar' logged in from 192.168.1.10 then 10.0.0.5 within 7.0 minutes",
+        "src_ip": "192.168.1.10 -> 10.0.0.5",
+        "first_seen": "2026-06-19T09:06:48.006489",
+        "last_seen": "2026-06-19T09:13:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'rkumar' logged in from 10.0.0.5 then 192.168.1.22 within 3.0 minutes",
+        "src_ip": "10.0.0.5 -> 192.168.1.22",
+        "first_seen": "2026-06-19T09:27:48.006489",
+        "last_seen": "2026-06-19T09:30:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'rkumar' logged in from 192.168.1.22 then 10.0.0.5 within 2.0 minutes",
+        "src_ip": "192.168.1.22 -> 10.0.0.5",
+        "first_seen": "2026-06-19T09:35:48.006489",
+        "last_seen": "2026-06-19T09:37:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'rkumar' logged in from 10.0.0.5 then 192.168.1.10 within 5.0 minutes",
+        "src_ip": "10.0.0.5 -> 192.168.1.10",
+        "first_seen": "2026-06-19T09:37:48.006489",
+        "last_seen": "2026-06-19T09:42:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'rkumar' logged in from 192.168.1.10 then 192.168.1.15 within 5.0 minutes",
+        "src_ip": "192.168.1.10 -> 192.168.1.15",
+        "first_seen": "2026-06-19T09:42:48.006489",
+        "last_seen": "2026-06-19T09:47:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'rkumar' logged in from 192.168.1.15 then 192.168.1.22 within 4.0 minutes",
+        "src_ip": "192.168.1.15 -> 192.168.1.22",
+        "first_seen": "2026-06-19T09:47:48.006489",
+        "last_seen": "2026-06-19T09:51:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'rkumar' logged in from 192.168.1.22 then 192.168.1.15 within 9.0 minutes",
+        "src_ip": "192.168.1.22 -> 192.168.1.15",
+        "first_seen": "2026-06-19T09:51:48.006489",
+        "last_seen": "2026-06-19T10:00:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'rkumar' logged in from 192.168.1.15 then 192.168.1.10 within 1.0 minutes",
+        "src_ip": "192.168.1.15 -> 192.168.1.10",
+        "first_seen": "2026-06-19T10:00:48.006489",
+        "last_seen": "2026-06-19T10:01:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'rkumar' logged in from 192.168.1.10 then 192.168.1.15 within 5.0 minutes",
+        "src_ip": "192.168.1.10 -> 192.168.1.15",
+        "first_seen": "2026-06-19T10:01:48.006489",
+        "last_seen": "2026-06-19T10:06:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'rkumar' logged in from 192.168.1.15 then 192.168.1.22 within 2.0 minutes",
+        "src_ip": "192.168.1.15 -> 192.168.1.22",
+        "first_seen": "2026-06-19T10:06:48.006489",
+        "last_seen": "2026-06-19T10:08:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'rkumar' logged in from 192.168.1.22 then 192.168.1.15 within 3.0 minutes",
+        "src_ip": "192.168.1.22 -> 192.168.1.15",
+        "first_seen": "2026-06-19T10:08:48.006489",
+        "last_seen": "2026-06-19T10:11:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'rkumar' logged in from 192.168.1.15 then 192.168.1.22 within 3.0 minutes",
+        "src_ip": "192.168.1.15 -> 192.168.1.22",
+        "first_seen": "2026-06-19T10:11:48.006489",
+        "last_seen": "2026-06-19T10:14:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'rkumar' logged in from 192.168.1.22 then 192.168.1.15 within 5.0 minutes",
+        "src_ip": "192.168.1.22 -> 192.168.1.15",
+        "first_seen": "2026-06-19T10:14:48.006489",
+        "last_seen": "2026-06-19T10:19:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'rkumar' logged in from 192.168.1.15 then 192.168.1.10 within 8.0 minutes",
+        "src_ip": "192.168.1.15 -> 192.168.1.10",
+        "first_seen": "2026-06-19T10:19:48.006489",
+        "last_seen": "2026-06-19T10:27:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'rkumar' logged in from 192.168.1.10 then 10.0.0.5 within 5.0 minutes",
+        "src_ip": "192.168.1.10 -> 10.0.0.5",
+        "first_seen": "2026-06-19T10:27:48.006489",
+        "last_seen": "2026-06-19T10:32:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'rkumar' logged in from 10.0.0.5 then 192.168.1.22 within 1.0 minutes",
+        "src_ip": "10.0.0.5 -> 192.168.1.22",
+        "first_seen": "2026-06-19T10:48:48.006489",
+        "last_seen": "2026-06-19T10:49:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'rkumar' logged in from 192.168.1.22 then 10.0.0.5 within 4.0 minutes",
+        "src_ip": "192.168.1.22 -> 10.0.0.5",
+        "first_seen": "2026-06-19T10:49:48.006489",
+        "last_seen": "2026-06-19T10:53:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'rkumar' logged in from 10.0.0.5 then 192.168.1.22 within 3.0 minutes",
+        "src_ip": "10.0.0.5 -> 192.168.1.22",
+        "first_seen": "2026-06-19T10:54:48.006489",
+        "last_seen": "2026-06-19T10:57:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'rkumar' logged in from 192.168.1.22 then 192.168.1.10 within 9.0 minutes",
+        "src_ip": "192.168.1.22 -> 192.168.1.10",
+        "first_seen": "2026-06-19T10:57:48.006489",
+        "last_seen": "2026-06-19T11:06:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'rkumar' logged in from 10.0.0.5 then 192.168.1.22 within 1.0 minutes",
+        "src_ip": "10.0.0.5 -> 192.168.1.22",
+        "first_seen": "2026-06-19T11:10:48.006489",
+        "last_seen": "2026-06-19T11:11:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'rkumar' logged in from 192.168.1.22 then 10.0.0.5 within 2.0 minutes",
+        "src_ip": "192.168.1.22 -> 10.0.0.5",
+        "first_seen": "2026-06-19T11:11:48.006489",
+        "last_seen": "2026-06-19T11:13:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'rkumar' logged in from 10.0.0.5 then 192.168.1.15 within 1.0 minutes",
+        "src_ip": "10.0.0.5 -> 192.168.1.15",
+        "first_seen": "2026-06-19T11:13:48.006489",
+        "last_seen": "2026-06-19T11:14:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'rkumar' logged in from 192.168.1.15 then 10.0.0.5 within 1.0 minutes",
+        "src_ip": "192.168.1.15 -> 10.0.0.5",
+        "first_seen": "2026-06-19T11:15:48.006489",
+        "last_seen": "2026-06-19T11:16:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'rkumar' logged in from 10.0.0.5 then 192.168.1.22 within 1.0 minutes",
+        "src_ip": "10.0.0.5 -> 192.168.1.22",
+        "first_seen": "2026-06-19T11:16:48.006489",
+        "last_seen": "2026-06-19T11:17:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'rkumar' logged in from 10.0.0.5 then 192.168.1.22 within 1.0 minutes",
+        "src_ip": "10.0.0.5 -> 192.168.1.22",
+        "first_seen": "2026-06-19T11:28:48.006489",
+        "last_seen": "2026-06-19T11:29:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'svc_backup' logged in from 192.168.1.15 then 192.168.1.10 within 6.0 minutes",
+        "src_ip": "192.168.1.15 -> 192.168.1.10",
+        "first_seen": "2026-06-19T09:05:48.006489",
+        "last_seen": "2026-06-19T09:11:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'svc_backup' logged in from 10.0.0.5 then 192.168.1.22 within 10.0 minutes",
+        "src_ip": "10.0.0.5 -> 192.168.1.22",
+        "first_seen": "2026-06-19T09:45:48.006489",
+        "last_seen": "2026-06-19T09:55:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'svc_backup' logged in from 192.168.1.22 then 192.168.1.10 within 3.0 minutes",
+        "src_ip": "192.168.1.22 -> 192.168.1.10",
+        "first_seen": "2026-06-19T09:55:48.006489",
+        "last_seen": "2026-06-19T09:58:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'svc_backup' logged in from 192.168.1.10 then 192.168.1.22 within 5.0 minutes",
+        "src_ip": "192.168.1.10 -> 192.168.1.22",
+        "first_seen": "2026-06-19T10:00:48.006489",
+        "last_seen": "2026-06-19T10:05:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'svc_backup' logged in from 192.168.1.10 then 192.168.1.22 within 8.0 minutes",
+        "src_ip": "192.168.1.10 -> 192.168.1.22",
+        "first_seen": "2026-06-19T10:25:48.006489",
+        "last_seen": "2026-06-19T10:33:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'svc_backup' logged in from 192.168.1.22 then 192.168.1.15 within 4.0 minutes",
+        "src_ip": "192.168.1.22 -> 192.168.1.15",
+        "first_seen": "2026-06-19T10:33:48.006489",
+        "last_seen": "2026-06-19T10:37:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'svc_backup' logged in from 192.168.1.22 then 192.168.1.15 within 7.0 minutes",
+        "src_ip": "192.168.1.22 -> 192.168.1.15",
+        "first_seen": "2026-06-19T10:54:48.006489",
+        "last_seen": "2026-06-19T11:01:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'svc_backup' logged in from 192.168.1.15 then 192.168.1.22 within 5.0 minutes",
+        "src_ip": "192.168.1.15 -> 192.168.1.22",
+        "first_seen": "2026-06-19T11:01:48.006489",
+        "last_seen": "2026-06-19T11:06:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'svc_backup' logged in from 192.168.1.22 then 10.0.0.5 within 3.0 minutes",
+        "src_ip": "192.168.1.22 -> 10.0.0.5",
+        "first_seen": "2026-06-19T11:27:48.006489",
+        "last_seen": "2026-06-19T11:30:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'jdoe' logged in from 10.0.0.5 then 192.168.1.22 within 6.0 minutes",
+        "src_ip": "10.0.0.5 -> 192.168.1.22",
+        "first_seen": "2026-06-19T08:39:48.006489",
+        "last_seen": "2026-06-19T08:45:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'jdoe' logged in from 192.168.1.22 then 192.168.1.15 within 2.0 minutes",
+        "src_ip": "192.168.1.22 -> 192.168.1.15",
+        "first_seen": "2026-06-19T08:45:48.006489",
+        "last_seen": "2026-06-19T08:47:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'jdoe' logged in from 192.168.1.15 then 192.168.1.10 within 6.0 minutes",
+        "src_ip": "192.168.1.15 -> 192.168.1.10",
+        "first_seen": "2026-06-19T08:47:48.006489",
+        "last_seen": "2026-06-19T08:53:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'jdoe' logged in from 192.168.1.10 then 192.168.1.15 within 4.0 minutes",
+        "src_ip": "192.168.1.10 -> 192.168.1.15",
+        "first_seen": "2026-06-19T08:56:48.006489",
+        "last_seen": "2026-06-19T09:00:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'jdoe' logged in from 192.168.1.15 then 192.168.1.10 within 6.0 minutes",
+        "src_ip": "192.168.1.15 -> 192.168.1.10",
+        "first_seen": "2026-06-19T09:00:48.006489",
+        "last_seen": "2026-06-19T09:06:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'jdoe' logged in from 192.168.1.10 then 192.168.1.22 within 2.0 minutes",
+        "src_ip": "192.168.1.10 -> 192.168.1.22",
+        "first_seen": "2026-06-19T09:06:48.006489",
+        "last_seen": "2026-06-19T09:08:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'jdoe' logged in from 192.168.1.22 then 192.168.1.15 within 5.0 minutes",
+        "src_ip": "192.168.1.22 -> 192.168.1.15",
+        "first_seen": "2026-06-19T09:08:48.006489",
+        "last_seen": "2026-06-19T09:13:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'jdoe' logged in from 192.168.1.15 then 192.168.1.10 within 3.0 minutes",
+        "src_ip": "192.168.1.15 -> 192.168.1.10",
+        "first_seen": "2026-06-19T09:24:48.006489",
+        "last_seen": "2026-06-19T09:27:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'jdoe' logged in from 192.168.1.10 then 192.168.1.15 within 2.0 minutes",
+        "src_ip": "192.168.1.10 -> 192.168.1.15",
+        "first_seen": "2026-06-19T09:27:48.006489",
+        "last_seen": "2026-06-19T09:29:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'jdoe' logged in from 192.168.1.10 then 192.168.1.22 within 7.0 minutes",
+        "src_ip": "192.168.1.10 -> 192.168.1.22",
+        "first_seen": "2026-06-19T09:34:48.006489",
+        "last_seen": "2026-06-19T09:41:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'jdoe' logged in from 192.168.1.22 then 10.0.0.5 within 9.0 minutes",
+        "src_ip": "192.168.1.22 -> 10.0.0.5",
+        "first_seen": "2026-06-19T09:47:48.006489",
+        "last_seen": "2026-06-19T09:56:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'jdoe' logged in from 10.0.0.5 then 192.168.1.15 within 1.0 minutes",
+        "src_ip": "10.0.0.5 -> 192.168.1.15",
+        "first_seen": "2026-06-19T10:50:48.006489",
+        "last_seen": "2026-06-19T10:51:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'jdoe' logged in from 10.0.0.5 then 192.168.1.15 within 3.0 minutes",
+        "src_ip": "10.0.0.5 -> 192.168.1.15",
+        "first_seen": "2026-06-19T11:13:48.006489",
+        "last_seen": "2026-06-19T11:16:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'jdoe' logged in from 192.168.1.15 then 192.168.1.10 within 4.0 minutes",
+        "src_ip": "192.168.1.15 -> 192.168.1.10",
+        "first_seen": "2026-06-19T11:16:48.006489",
+        "last_seen": "2026-06-19T11:20:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'asharma' logged in from 192.168.1.22 then 103.21.244.10 within 1.0 minutes",
+        "src_ip": "192.168.1.22 -> 103.21.244.10",
+        "first_seen": "2026-06-19T08:44:48.006489",
+        "last_seen": "2026-06-19T08:45:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'asharma' logged in from 103.21.244.10 then 45.227.255.206 within 3.0 minutes",
+        "src_ip": "103.21.244.10 -> 45.227.255.206",
+        "first_seen": "2026-06-19T08:45:48.006489",
+        "last_seen": "2026-06-19T08:48:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'asharma' logged in from 45.227.255.206 then 192.168.1.15 within 5.0 minutes",
+        "src_ip": "45.227.255.206 -> 192.168.1.15",
+        "first_seen": "2026-06-19T08:48:48.006489",
+        "last_seen": "2026-06-19T08:53:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'asharma' logged in from 192.168.1.15 then 192.168.1.22 within 3.0 minutes",
+        "src_ip": "192.168.1.15 -> 192.168.1.22",
+        "first_seen": "2026-06-19T08:53:48.006489",
+        "last_seen": "2026-06-19T08:56:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'asharma' logged in from 192.168.1.22 then 10.0.0.5 within 1.0 minutes",
+        "src_ip": "192.168.1.22 -> 10.0.0.5",
+        "first_seen": "2026-06-19T08:56:48.006489",
+        "last_seen": "2026-06-19T08:57:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'asharma' logged in from 10.0.0.5 then 192.168.1.22 within 1.0 minutes",
+        "src_ip": "10.0.0.5 -> 192.168.1.22",
+        "first_seen": "2026-06-19T08:57:48.006489",
+        "last_seen": "2026-06-19T08:58:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'asharma' logged in from 192.168.1.10 then 10.0.0.5 within 4.0 minutes",
+        "src_ip": "192.168.1.10 -> 10.0.0.5",
+        "first_seen": "2026-06-19T09:24:48.006489",
+        "last_seen": "2026-06-19T09:28:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'asharma' logged in from 10.0.0.5 then 192.168.1.10 within 1.0 minutes",
+        "src_ip": "10.0.0.5 -> 192.168.1.10",
+        "first_seen": "2026-06-19T09:31:48.006489",
+        "last_seen": "2026-06-19T09:32:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'asharma' logged in from 192.168.1.10 then 192.168.1.15 within 2.0 minutes",
+        "src_ip": "192.168.1.10 -> 192.168.1.15",
+        "first_seen": "2026-06-19T09:32:48.006489",
+        "last_seen": "2026-06-19T09:34:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'asharma' logged in from 192.168.1.15 then 192.168.1.10 within 3.0 minutes",
+        "src_ip": "192.168.1.15 -> 192.168.1.10",
+        "first_seen": "2026-06-19T09:34:48.006489",
+        "last_seen": "2026-06-19T09:37:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'asharma' logged in from 10.0.0.5 then 192.168.1.22 within 4.0 minutes",
+        "src_ip": "10.0.0.5 -> 192.168.1.22",
+        "first_seen": "2026-06-19T10:03:48.006489",
+        "last_seen": "2026-06-19T10:07:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'asharma' logged in from 192.168.1.15 then 192.168.1.22 within 2.0 minutes",
+        "src_ip": "192.168.1.15 -> 192.168.1.22",
+        "first_seen": "2026-06-19T10:30:48.006489",
+        "last_seen": "2026-06-19T10:32:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'asharma' logged in from 192.168.1.22 then 192.168.1.15 within 6.0 minutes",
+        "src_ip": "192.168.1.22 -> 192.168.1.15",
+        "first_seen": "2026-06-19T10:32:48.006489",
+        "last_seen": "2026-06-19T10:38:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'asharma' logged in from 192.168.1.15 then 192.168.1.10 within 4.0 minutes",
+        "src_ip": "192.168.1.15 -> 192.168.1.10",
+        "first_seen": "2026-06-19T10:38:48.006489",
+        "last_seen": "2026-06-19T10:42:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'asharma' logged in from 192.168.1.10 then 192.168.1.22 within 6.0 minutes",
+        "src_ip": "192.168.1.10 -> 192.168.1.22",
+        "first_seen": "2026-06-19T10:56:48.006489",
+        "last_seen": "2026-06-19T11:02:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'asharma' logged in from 192.168.1.22 then 192.168.1.15 within 9.0 minutes",
+        "src_ip": "192.168.1.22 -> 192.168.1.15",
+        "first_seen": "2026-06-19T11:02:48.006489",
+        "last_seen": "2026-06-19T11:11:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'asharma' logged in from 192.168.1.15 then 192.168.1.22 within 2.0 minutes",
+        "src_ip": "192.168.1.15 -> 192.168.1.22",
+        "first_seen": "2026-06-19T11:11:48.006489",
+        "last_seen": "2026-06-19T11:13:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'asharma' logged in from 192.168.1.22 then 192.168.1.10 within 4.0 minutes",
+        "src_ip": "192.168.1.22 -> 192.168.1.10",
+        "first_seen": "2026-06-19T11:18:48.006489",
+        "last_seen": "2026-06-19T11:22:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'asharma' logged in from 192.168.1.10 then 192.168.1.15 within 5.0 minutes",
+        "src_ip": "192.168.1.10 -> 192.168.1.15",
+        "first_seen": "2026-06-19T11:22:48.006489",
+        "last_seen": "2026-06-19T11:27:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'asharma' logged in from 192.168.1.15 then 192.168.1.22 within 3.0 minutes",
+        "src_ip": "192.168.1.15 -> 192.168.1.22",
+        "first_seen": "2026-06-19T11:30:48.006489",
+        "last_seen": "2026-06-19T11:33:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'root' logged in from 192.168.1.10 then 192.168.1.15 within 2.0 minutes",
+        "src_ip": "192.168.1.10 -> 192.168.1.15",
+        "first_seen": "2026-06-19T08:46:48.006489",
+        "last_seen": "2026-06-19T08:48:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'root' logged in from 192.168.1.15 then 192.168.1.10 within 10.0 minutes",
+        "src_ip": "192.168.1.15 -> 192.168.1.10",
+        "first_seen": "2026-06-19T08:51:48.006489",
+        "last_seen": "2026-06-19T09:01:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'root' logged in from 192.168.1.10 then 192.168.1.15 within 1.0 minutes",
+        "src_ip": "192.168.1.10 -> 192.168.1.15",
+        "first_seen": "2026-06-19T09:01:48.006489",
+        "last_seen": "2026-06-19T09:02:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'root' logged in from 192.168.1.10 then 10.0.0.5 within 3.0 minutes",
+        "src_ip": "192.168.1.10 -> 10.0.0.5",
+        "first_seen": "2026-06-19T09:02:48.006489",
+        "last_seen": "2026-06-19T09:05:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'root' logged in from 10.0.0.5 then 192.168.1.15 within 1.0 minutes",
+        "src_ip": "10.0.0.5 -> 192.168.1.15",
+        "first_seen": "2026-06-19T09:05:48.006489",
+        "last_seen": "2026-06-19T09:06:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'root' logged in from 192.168.1.15 then 10.0.0.5 within 2.0 minutes",
+        "src_ip": "192.168.1.15 -> 10.0.0.5",
+        "first_seen": "2026-06-19T09:06:48.006489",
+        "last_seen": "2026-06-19T09:08:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'root' logged in from 192.168.1.10 then 192.168.1.22 within 2.0 minutes",
+        "src_ip": "192.168.1.10 -> 192.168.1.22",
+        "first_seen": "2026-06-19T09:21:48.006489",
+        "last_seen": "2026-06-19T09:23:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'root' logged in from 192.168.1.22 then 192.168.1.15 within 4.0 minutes",
+        "src_ip": "192.168.1.22 -> 192.168.1.15",
+        "first_seen": "2026-06-19T09:50:48.006489",
+        "last_seen": "2026-06-19T09:54:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'root' logged in from 10.0.0.5 then 192.168.1.15 within 1.0 minutes",
+        "src_ip": "10.0.0.5 -> 192.168.1.15",
+        "first_seen": "2026-06-19T10:24:48.006489",
+        "last_seen": "2026-06-19T10:25:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'root' logged in from 192.168.1.15 then 192.168.1.22 within 2.0 minutes",
+        "src_ip": "192.168.1.15 -> 192.168.1.22",
+        "first_seen": "2026-06-19T10:25:48.006489",
+        "last_seen": "2026-06-19T10:27:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'root' logged in from 192.168.1.22 then 192.168.1.10 within 1.0 minutes",
+        "src_ip": "192.168.1.22 -> 192.168.1.10",
+        "first_seen": "2026-06-19T10:36:48.006489",
+        "last_seen": "2026-06-19T10:37:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'root' logged in from 10.0.0.5 then 192.168.1.22 within 9.0 minutes",
+        "src_ip": "10.0.0.5 -> 192.168.1.22",
+        "first_seen": "2026-06-19T10:50:48.006489",
+        "last_seen": "2026-06-19T10:59:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'root' logged in from 192.168.1.22 then 10.0.0.5 within 1.0 minutes",
+        "src_ip": "192.168.1.22 -> 10.0.0.5",
+        "first_seen": "2026-06-19T11:07:48.006489",
+        "last_seen": "2026-06-19T11:08:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'guest' logged in from 192.168.1.22 then 10.0.0.5 within 8.0 minutes",
+        "src_ip": "192.168.1.22 -> 10.0.0.5",
+        "first_seen": "2026-06-19T09:02:48.006489",
+        "last_seen": "2026-06-19T09:10:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'guest' logged in from 10.0.0.5 then 192.168.1.22 within 5.0 minutes",
+        "src_ip": "10.0.0.5 -> 192.168.1.22",
+        "first_seen": "2026-06-19T09:10:48.006489",
+        "last_seen": "2026-06-19T09:15:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'guest' logged in from 192.168.1.22 then 10.0.0.5 within 6.0 minutes",
+        "src_ip": "192.168.1.22 -> 10.0.0.5",
+        "first_seen": "2026-06-19T09:15:48.006489",
+        "last_seen": "2026-06-19T09:21:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'guest' logged in from 10.0.0.5 then 192.168.1.15 within 3.0 minutes",
+        "src_ip": "10.0.0.5 -> 192.168.1.15",
+        "first_seen": "2026-06-19T09:21:48.006489",
+        "last_seen": "2026-06-19T09:24:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'guest' logged in from 192.168.1.15 then 10.0.0.5 within 1.0 minutes",
+        "src_ip": "192.168.1.15 -> 10.0.0.5",
+        "first_seen": "2026-06-19T09:24:48.006489",
+        "last_seen": "2026-06-19T09:25:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'guest' logged in from 192.168.1.22 then 10.0.0.5 within 9.0 minutes",
+        "src_ip": "192.168.1.22 -> 10.0.0.5",
+        "first_seen": "2026-06-19T09:39:48.006489",
+        "last_seen": "2026-06-19T09:48:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'guest' logged in from 192.168.1.10 then 192.168.1.22 within 10.0 minutes",
+        "src_ip": "192.168.1.10 -> 192.168.1.22",
+        "first_seen": "2026-06-19T10:22:48.006489",
+        "last_seen": "2026-06-19T10:32:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'guest' logged in from 192.168.1.15 then 192.168.1.10 within 3.0 minutes",
+        "src_ip": "192.168.1.15 -> 192.168.1.10",
+        "first_seen": "2026-06-19T10:35:48.006489",
+        "last_seen": "2026-06-19T10:38:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'guest' logged in from 192.168.1.10 then 192.168.1.22 within 4.0 minutes",
+        "src_ip": "192.168.1.10 -> 192.168.1.22",
+        "first_seen": "2026-06-19T10:38:48.006489",
+        "last_seen": "2026-06-19T10:42:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'guest' logged in from 192.168.1.22 then 192.168.1.15 within 4.0 minutes",
+        "src_ip": "192.168.1.22 -> 192.168.1.15",
+        "first_seen": "2026-06-19T10:42:48.006489",
+        "last_seen": "2026-06-19T10:46:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'guest' logged in from 192.168.1.15 then 10.0.0.5 within 8.0 minutes",
+        "src_ip": "192.168.1.15 -> 10.0.0.5",
+        "first_seen": "2026-06-19T10:46:48.006489",
+        "last_seen": "2026-06-19T10:54:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'guest' logged in from 192.168.1.15 then 192.168.1.22 within 6.0 minutes",
+        "src_ip": "192.168.1.15 -> 192.168.1.22",
+        "first_seen": "2026-06-19T11:21:48.006489",
+        "last_seen": "2026-06-19T11:27:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'guest' logged in from 192.168.1.22 then 192.168.1.10 within 5.0 minutes",
+        "src_ip": "192.168.1.22 -> 192.168.1.10",
+        "first_seen": "2026-06-19T11:27:48.006489",
+        "last_seen": "2026-06-19T11:32:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'admin' logged in from 192.168.1.22 then 192.168.1.10 within 4.0 minutes",
+        "src_ip": "192.168.1.22 -> 192.168.1.10",
+        "first_seen": "2026-06-19T08:51:48.006489",
+        "last_seen": "2026-06-19T08:55:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'admin' logged in from 192.168.1.22 then 192.168.1.15 within 8.0 minutes",
+        "src_ip": "192.168.1.22 -> 192.168.1.15",
+        "first_seen": "2026-06-19T09:17:48.006489",
+        "last_seen": "2026-06-19T09:25:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'admin' logged in from 192.168.1.15 then 192.168.1.22 within 5.0 minutes",
+        "src_ip": "192.168.1.15 -> 192.168.1.22",
+        "first_seen": "2026-06-19T09:25:48.006489",
+        "last_seen": "2026-06-19T09:30:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'admin' logged in from 192.168.1.10 then 192.168.1.22 within 9.0 minutes",
+        "src_ip": "192.168.1.10 -> 192.168.1.22",
+        "first_seen": "2026-06-19T09:43:48.006489",
+        "last_seen": "2026-06-19T09:52:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'admin' logged in from 192.168.1.10 then 10.0.0.5 within 1.0 minutes",
+        "src_ip": "192.168.1.10 -> 10.0.0.5",
+        "first_seen": "2026-06-19T09:52:48.006489",
+        "last_seen": "2026-06-19T09:53:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'admin' logged in from 10.0.0.5 then 192.168.1.22 within 6.0 minutes",
+        "src_ip": "10.0.0.5 -> 192.168.1.22",
+        "first_seen": "2026-06-19T09:53:48.006489",
+        "last_seen": "2026-06-19T09:59:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'admin' logged in from 192.168.1.22 then 10.0.0.5 within 7.0 minutes",
+        "src_ip": "192.168.1.22 -> 10.0.0.5",
+        "first_seen": "2026-06-19T09:59:48.006489",
+        "last_seen": "2026-06-19T10:06:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'admin' logged in from 10.0.0.5 then 192.168.1.15 within 6.0 minutes",
+        "src_ip": "10.0.0.5 -> 192.168.1.15",
+        "first_seen": "2026-06-19T10:06:48.006489",
+        "last_seen": "2026-06-19T10:12:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'admin' logged in from 192.168.1.15 then 10.0.0.5 within 4.0 minutes",
+        "src_ip": "192.168.1.15 -> 10.0.0.5",
+        "first_seen": "2026-06-19T10:12:48.006489",
+        "last_seen": "2026-06-19T10:16:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'admin' logged in from 10.0.0.5 then 192.168.1.15 within 3.0 minutes",
+        "src_ip": "10.0.0.5 -> 192.168.1.15",
+        "first_seen": "2026-06-19T10:16:48.006489",
+        "last_seen": "2026-06-19T10:19:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'admin' logged in from 192.168.1.15 then 10.0.0.5 within 1.0 minutes",
+        "src_ip": "192.168.1.15 -> 10.0.0.5",
+        "first_seen": "2026-06-19T10:50:48.006489",
+        "last_seen": "2026-06-19T10:51:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'admin' logged in from 10.0.0.5 then 192.168.1.15 within 5.0 minutes",
+        "src_ip": "10.0.0.5 -> 192.168.1.15",
+        "first_seen": "2026-06-19T10:51:48.006489",
+        "last_seen": "2026-06-19T10:56:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'admin' logged in from 192.168.1.15 then 10.0.0.5 within 8.0 minutes",
+        "src_ip": "192.168.1.15 -> 10.0.0.5",
+        "first_seen": "2026-06-19T10:56:48.006489",
+        "last_seen": "2026-06-19T11:04:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'admin' logged in from 10.0.0.5 then 192.168.1.10 within 6.0 minutes",
+        "src_ip": "10.0.0.5 -> 192.168.1.10",
+        "first_seen": "2026-06-19T11:04:48.006489",
+        "last_seen": "2026-06-19T11:10:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'admin' logged in from 192.168.1.10 then 192.168.1.15 within 5.0 minutes",
+        "src_ip": "192.168.1.10 -> 192.168.1.15",
+        "first_seen": "2026-06-19T11:10:48.006489",
+        "last_seen": "2026-06-19T11:15:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'admin' logged in from 192.168.1.15 then 192.168.1.10 within 3.0 minutes",
+        "src_ip": "192.168.1.15 -> 192.168.1.10",
+        "first_seen": "2026-06-19T11:15:48.006489",
+        "last_seen": "2026-06-19T11:18:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'admin' logged in from 192.168.1.10 then 192.168.1.15 within 7.0 minutes",
+        "src_ip": "192.168.1.10 -> 192.168.1.15",
+        "first_seen": "2026-06-19T11:18:48.006489",
+        "last_seen": "2026-06-19T11:25:48.006489",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'admin' logged in from 192.168.1.15 then 10.0.0.5 within 5.0 minutes",
+        "src_ip": "192.168.1.15 -> 10.0.0.5",
+        "first_seen": "2026-06-19T11:25:48.006489",
+        "last_seen": "2026-06-19T11:30:48.006489",
+        "event_count": 2
+      }
+    ]
+  },
+  {
+    "scan_timestamp": "2026-06-19T11:36:08.092315",
+    "total_alerts": 8,
+    "alerts": [
+      {
+        "severity": "CRITICAL",
+        "category": "SQL Injection Attempt",
+        "description": "Malicious payload detected from 45.227.255.206 targeting /login?user=' OR '1'='1",
+        "src_ip": "45.227.255.206",
+        "first_seen": "2026-06-19T10:16:08.042171",
+        "last_seen": "2026-06-19T10:16:08.042171",
+        "event_count": 1
+      },
+      {
+        "severity": "CRITICAL",
+        "category": "SQL Injection Attempt",
+        "description": "Malicious payload detected from 45.227.255.206 targeting /login?user=' UNION SELECT NULL--",
+        "src_ip": "45.227.255.206",
+        "first_seen": "2026-06-19T10:17:08.042171",
+        "last_seen": "2026-06-19T10:17:08.042171",
+        "event_count": 1
+      },
+      {
+        "severity": "CRITICAL",
+        "category": "SQL Injection Attempt",
+        "description": "Malicious payload detected from 45.227.255.206 targeting /login?user=admin'--",
+        "src_ip": "45.227.255.206",
+        "first_seen": "2026-06-19T10:18:08.042171",
+        "last_seen": "2026-06-19T10:18:08.042171",
+        "event_count": 1
+      },
+      {
+        "severity": "CRITICAL",
+        "category": "SQL Injection Attempt",
+        "description": "Malicious payload detected from 45.227.255.206 targeting /login?user=1; DROP TABLE users",
+        "src_ip": "45.227.255.206",
+        "first_seen": "2026-06-19T10:19:08.042171",
+        "last_seen": "2026-06-19T10:19:08.042171",
+        "event_count": 1
+      },
+      {
+        "severity": "HIGH",
+        "category": "Brute Force Attack",
+        "description": "35 failed login attempts from 185.220.101.5 within 5 minutes (target user: admin)",
+        "src_ip": "185.220.101.5",
+        "first_seen": "2026-06-19T09:21:08.042171",
+        "last_seen": "2026-06-19T09:25:40.042171",
+        "event_count": 35
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'asharma' logged in from 192.168.1.15 then 103.21.244.10 within 6.0 minutes",
+        "src_ip": "192.168.1.15 -> 103.21.244.10",
+        "first_seen": "2026-06-19T08:40:08.042171",
+        "last_seen": "2026-06-19T08:46:08.042171",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'asharma' logged in from 103.21.244.10 then 192.168.1.15 within 2.0 minutes",
+        "src_ip": "103.21.244.10 -> 192.168.1.15",
+        "first_seen": "2026-06-19T08:46:08.042171",
+        "last_seen": "2026-06-19T08:48:08.042171",
+        "event_count": 2
+      },
+      {
+        "severity": "HIGH",
+        "category": "Impossible Travel",
+        "description": "User 'asharma' logged in from 192.168.1.15 then 45.227.255.206 within 1.0 minutes",
+        "src_ip": "192.168.1.15 -> 45.227.255.206",
+        "first_seen": "2026-06-19T08:48:08.042171",
+        "last_seen": "2026-06-19T08:49:08.042171",
+        "event_count": 2
+      }
+    ]
+  }
+]
